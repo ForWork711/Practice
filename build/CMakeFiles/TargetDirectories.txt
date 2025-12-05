@@ -1,0 +1,3 @@
+/home/spd/BBC/build/CMakeFiles/BBC.dir
+/home/spd/BBC/build/CMakeFiles/edit_cache.dir
+/home/spd/BBC/build/CMakeFiles/rebuild_cache.dir
